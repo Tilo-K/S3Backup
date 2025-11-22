@@ -1,0 +1,19 @@
+﻿{
+  "targets": [
+    {
+      "from": {
+        "type": "s3",
+        "bucketName": "",
+        "region": "",
+        "subfolder": "sub/folder",
+        "endpoint": "",
+        "accessKey": "",
+        "secretKey": ""
+      },
+      "to": {
+        "type": "local",
+        "subfolder": "C:\\Users\\stuff\\stuff"
+      }
+    }
+  ]
+}
